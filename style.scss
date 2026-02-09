@@ -1,0 +1,28 @@
+@import 'mixis';
+
+body {
+  background: linear-gradient(135deg, #075559, #1ad496);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  text-align: center;
+  padding: 40px;
+}
+
+.container {
+  background: rgba(255,255,255,0.1);
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  max-width: 600px;
+}
+
+h1 {
+  @include heading-style(48px, 800, #ffffff);
+}
+
+p {
+  @include body-text(20px, 400, #e8e8e8);
+}
